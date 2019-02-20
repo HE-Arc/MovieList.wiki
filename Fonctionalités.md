@@ -3,6 +3,7 @@
 - Rechercher dans l'API externe
 - Ajouter à sa liste
 - Supprimer de sa liste
+- trier sa liste
 - Marquer comme vu / à voir
   - Note
 - partager sa liste

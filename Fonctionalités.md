@@ -12,3 +12,8 @@
 ## optionnel
 
 - Proposer son film à quelqu'un (ami/email/lien)
+
+# Bibliothèques utilisées
+
+- React
+- Bulma

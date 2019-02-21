@@ -1,4 +1,4 @@
 Welcome to the MovieList wiki!
 
-* [Fonctionnalités](Fonctionnalités)
+* [Fonctionalités](Fonctionalités)
 * [Structure de données](MovieListStructureDb/MovieListStructureDb)
